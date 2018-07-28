@@ -1,6 +1,6 @@
 Welcome to the HSTAdir wiki!
 
-##Notes for Directors
+## Notes for Directors
 
 HSTAdir
 Note for Directors
