@@ -13,6 +13,8 @@ Here is a schedule of director Actions for a typical Week
   * the Draw, PlayDay-Sunday
 
 ##  Why are you so Controlling with ResHSTA, Kirt ?
+## Topics
+
 * Signing in to ResHSTA Account; Using gmail Help
 *  - ResHSTA in the To Box
 * Your gmail and ResHSTA - Avoiding Entanglement
