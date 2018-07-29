@@ -15,7 +15,7 @@ Here is a schedule of director Actions for a typical Week
 ##  Why are you so Controlling with ResHSTA, Kirt ?
 ## Topics
 
-* [Use BCC field](Use BCC) when send a list of emails
+* [Use BCC field]:[https://github.com/kirtw/HSTAdir/wiki/Use BCC] when send a list of emails
 * Signing in to ResHSTA Account; Using gmail Help
 *  - ResHSTA in the To Box
 * Your gmail and ResHSTA - Avoiding Entanglement
