@@ -1,9 +1,4 @@
-Welcome to the HSTAdir wiki!
-
 ## Notes for Directors
-
-HSTAdir
-Note for Directors
 
 These are Strongly Suggested Procedures for preventing Sunday afternoon trauma and drama at HSTA.
 
@@ -16,9 +11,11 @@ Here is a schedule of director Actions for a typical Week
 ## Topics
 
 * [Use BCC field](/kirtw/HSTAdir/wiki/Use-BCC) when send a list of emails
-* Signing in to ResHSTA Account; Using gmail Help
+* [Use Invitations-List](Invitations-List) - not AllContacts or MyContacts.
+* [Archive - Don't Delete](/kirtw/HSTAdir/wiki/Dont-Delete)
+* [Signing-in](/kirtw/HSTAdir/wiki/Signing-In) to ResHSTA Account; Using gmail Help
 *  - ResHSTA in the To Box
-* Your gmail and ResHSTA - Avoiding Entanglement
-* ResHSTA gmail Configuration, PW etc. - Call me, Dont Change it
-* Updates to the Contact List - Send me an update, Ill do it
+* [Avoiding Entanglement with Your gmail](/kirtw/HSTAdir/wiki/Gmail-Entanglement)- 
+* ResHSTA gmail [Configuration](/kirtw/HSTAdir/wiki/Configuration), PW etc. - Call me, Dont Change it
+* Updates to the [Contact List](/kirtw/HSTAdir/wiki/Contact-List) - Send me an update, Ill do it.
 
