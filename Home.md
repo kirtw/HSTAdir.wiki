@@ -3,9 +3,9 @@
 These are Strongly Suggested Procedures for preventing Sunday afternoon trauma and drama at HSTA.
 
 Here is a schedule of director Actions for a typical Week 
-  * Invitation, Counting Responses, Num of Cts, Reserve Cts, 
+  * [Invitation](Invitation),   Counting Responses,  Number of Cts, Reserve Cts, 
   * YoureIn, WaitingList-email Juggling Changes, 
-  * the Draw, PlayDay-Sunday
+  * the Draw, PlayDay-Sunday  
 
 ##  Why are you so [Controlling](/kirtw/HSTAdir/wiki/Control) with ResHSTA, Kirt ?
 ## Topics
