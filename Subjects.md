@@ -1,4 +1,4 @@
-**Subjects** in ResHSTA emails work best when standardized as follows-   
+**Subjects** in ResHSTA emails work best when standardized in three parts as follows-   
 1) Start with HSTA  
 2) Use a standard Descriptor such as the following-  
    a) [Invitation to Play](Invitation)  
