@@ -1,4 +1,4 @@
-Use a Subject similar to the following-
+Use a [Subject](Subject) similar to the following-
 
 ### HSTA  Invitation to play, Sunday @date@, 2018
 
