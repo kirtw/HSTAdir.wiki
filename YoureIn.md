@@ -1,3 +1,8 @@
+Use a Subject like-  
+**HSTA  You're In to Play   Sunday, @date@, 2018**
+
+Here is template text to copy intot he email body (and edit as you like)
+
 You are in to play this Sunday.
 
 Please reply once more to confirm you received this notice and you will be there Sunday
