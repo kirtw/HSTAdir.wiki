@@ -4,7 +4,7 @@ These are Strongly Suggested Procedures for preventing Sunday afternoon trauma a
 
 Here is a schedule of director Actions for a typical Week 
   * [Invitation](Invitation),   Counting Responses,  Number of Cts, Reserve Cts, 
-  * YoureIn, WaitingList-email Juggling Changes, 
+  * [YoureIn](YoureIn), WaitingList-email Juggling Changes, 
   * the Draw, PlayDay-Sunday  
 
 ##  Why are you so [Controlling](/kirtw/HSTAdir/wiki/Control) with ResHSTA, Kirt ?
