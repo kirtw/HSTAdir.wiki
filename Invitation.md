@@ -18,5 +18,5 @@ Directors for <Month> 2018
 @name@   @opt phone here@  
 
 BTW, you do not need to edit the subject as in days passed, but you may.
-If your email address is obscure ("Larry L" aka <UncleRemos@backwoods.org>),
+If your email address is obscure,
     then sign your name in the body or Subject.
