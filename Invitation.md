@@ -1,6 +1,6 @@
 Use a [Subject](Subject) similar to the following-
 
-### HSTA  Invitation to play, Sunday @date@, 2018
+### HSTA  Invitation to play, Sunday @date@, 2020
 
 **Here is a text template you can copy and edit in ResHSTA gmail-**
 
