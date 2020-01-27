@@ -2,6 +2,8 @@
 
 These are Strongly Suggested Procedures for preventing Sunday afternoon trauma and drama at HSTA.
 
+If you are a new Director, here is an [Introductory Overview](/kirtw/HSTAdir/wiki/IntroNew).
+
 Here is a schedule of director Actions for a typical Week 
   * [Invitation](Invitation),   Counting Responses,  Number of Cts, Reserve Cts, 
   * [YoureIn](YoureIn), WaitingList-email Juggling Changes, 
