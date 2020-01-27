@@ -8,6 +8,7 @@ Here is a schedule of director Actions for a typical Week
   * the Draw, PlayDay-Sunday  
 
 ##  Why are you so [Controlling](/kirtw/HSTAdir/wiki/Control) with ResHSTA, Kirt ?
+           [Because](/kirtw/HSTAdir/wiki/Control).
 ## Topics
 
 * [Use BCC field](/kirtw/HSTAdir/wiki/Use-BCC) when send a list of emails  
