@@ -13,10 +13,10 @@ Reply to this email with one of these choices:
 2) I regretfully cannot this week.
 3) I am not sure yet- keep me on the waiting list.
 
-Directors for <Month> 2018  
-@name@   @opt phone here@  
-@name@   @opt phone here@  
+Directors for <Month> 2020  
+@dir name@   @opt phone here@  
+@dir name@   @opt phone here@  
 
 BTW, you do not need to edit the subject as in days passed, but you may.
 If your email address is obscure,
-    then sign your name in the body or Subject.
+    then sign your name in the body.
